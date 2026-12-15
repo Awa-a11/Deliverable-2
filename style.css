@@ -1,0 +1,615 @@
+
+/* GENERAL PAGE SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background-color: #f5f2eb;
+    color: #292822;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f5f2eb;
+    border-bottom: 1px solid #dedbd2;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: #292822;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #a33d32;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #292822;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #a33d32;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 620px;
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.eyebrow {
+    color: #a33d32;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 6vw, 85px);
+    line-height: 1.08;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #a33d32;
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 440px;
+    color: #68665e;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #a33d32;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.main-button:hover {
+    background-color: #762b24;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.image-caption {
+    text-align: right;
+    font-size: 10px;
+    color: #77736a;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+
+/* INTRODUCTION SECTION */
+
+.introduction {
+    background-color: #e9e5db;
+    padding: 100px 10%;
+}
+
+.intro-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.intro-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.intro-text p {
+    color: #5f5c54;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+
+/* EXHIBITION SECTION */
+
+.exhibition {
+    padding: 110px 10%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 50px;
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    font-weight: 500;
+}
+
+.section-description {
+    max-width: 360px;
+    color: #68665e;
+    font-size: 14px;
+}
+
+
+/* PHOTO GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 75px 45px;
+    align-items: start;
+}
+
+.gallery-card {
+    width: 100%;
+}
+
+.gallery-card-offset {
+    margin-top: 100px;
+}
+
+.gallery-image {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    background-color: #dedbd2;
+}
+
+.gallery-image img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: transform 0.5s, filter 0.5s;
+}
+
+/* Different image sizes create an editorial layout */
+
+.gallery-card:nth-child(2) img {
+    height: 430px;
+}
+
+.gallery-card:nth-child(3) img {
+    height: 400px;
+}
+
+.gallery-card:nth-child(4) img {
+    height: 340px;
+}
+
+.gallery-card:nth-child(5) img {
+    height: 420px;
+}
+
+/* Images become coloured when visitors hover over them */
+
+.gallery-image:hover img {
+    transform: scale(1.04);
+    filter: grayscale(0%);
+}
+
+.image-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #a33d32;
+    color: white;
+    padding: 5px 12px;
+    font-size: 12px;
+}
+
+.card-info {
+    padding-top: 22px;
+}
+
+.card-category {
+    color: #a33d32;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.card-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.card-info > p:not(.card-category) {
+    color: #68665e;
+    font-size: 14px;
+    max-width: 430px;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    display: inline-block;
+    color: #a33d32;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid #a33d32;
+    padding-bottom: 3px;
+}
+
+.read-more:hover {
+    color: #762b24;
+}
+
+
+/* POP-UP EXPLANATIONS */
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(25, 24, 21, 0.75);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 200;
+}
+
+/* Displays the selected pop-up */
+
+.popup:target {
+    display: flex;
+}
+
+/* Small square information window */
+
+.popup-content {
+    background-color: #f5f2eb;
+    width: min(90vw, 450px);
+    height: min(450px, 75vh);
+    overflow-y: auto;
+    padding: 35px;
+    position: relative;
+    animation: popup-appear 0.3s ease;
+}
+
+/* Pop-up heading */
+
+.popup-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+/* Pop-up paragraphs */
+
+.popup-content > p:not(.card-category):not(.popup-credit) {
+    color: #5f5c54;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+/* Close button */
+
+.close-button {
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    color: #292822;
+    font-size: 30px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.close-button:hover {
+    color: #a33d32;
+}
+
+/* Image source information */
+
+.popup-credit {
+    border-top: 1px solid #dedbd2;
+    padding-top: 15px;
+    margin-top: 25px;
+    color: #77736a;
+    font-size: 11px;
+}
+
+/* Custom scrollbar */
+
+.popup-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.popup-content::-webkit-scrollbar-track {
+    background-color: #e9e5db;
+}
+
+.popup-content::-webkit-scrollbar-thumb {
+    background-color: #a33d32;
+}
+
+/* Pop-up animation */
+
+@keyframes popup-appear {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* BIG IDEA SECTION */
+
+.big-idea {
+    background-color: #292822;
+    color: #f5f2eb;
+    padding: 110px 15%;
+    text-align: center;
+}
+
+.big-idea .eyebrow {
+    color: #d58c7f;
+}
+
+.big-idea h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.3;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.big-idea h2 span {
+    color: #d58c7f;
+    font-style: italic;
+}
+
+.big-idea > p:last-child {
+    max-width: 650px;
+    margin: auto;
+    color: #c5c1b7;
+    font-size: 15px;
+}
+
+
+/* SOURCES SECTION */
+
+.sources {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.sources h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.sources > p:not(.eyebrow) {
+    color: #68665e;
+    margin-bottom: 25px;
+}
+
+.sources > a {
+    display: inline-block;
+    color: #a33d32;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid #a33d32;
+}
+
+.sources .source-note {
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #292822;
+    color: #f5f2eb;
+    padding: 35px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p:first-child {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+footer p:nth-child(2) {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #c5c1b7;
+}
+
+footer a {
+    color: #d58c7f;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+
+/* RESPONSIVE DESIGN FOR SMALL SCREENS */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 60px 7%;
+        gap: 35px;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .intro-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .introduction {
+        padding: 70px 7%;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .exhibition {
+        padding: 70px 7%;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .gallery-card-offset {
+        margin-top: 0;
+    }
+
+    .gallery-image img,
+    .gallery-card:nth-child(n) img {
+        height: 350px;
+    }
+
+    .popup-content {
+        width: min(88vw, 420px);
+        height: min(420px, 75vh);
+        padding: 30px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* EXTRA SMALL SCREENS */
+
+@media (max-width: 450px) {
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .intro-content h2 {
+        font-size: 38px;
+    }
+
+    .gallery-image img,
+    .gallery-card:nth-child(n) img {
+        height: 280px;
+    }
+
+    .popup-content {
+        width: 90vw;
+        height: 70vh;
+        padding: 25px;
+    }
+
+    .popup-content h2 {
+        font-size: 27px;
+    }
+
+}
